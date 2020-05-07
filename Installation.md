@@ -1,0 +1,95 @@
+The installer is currently stored in my Google Drive:
+
+https://drive.google.com/open?id=11CH1pfbIp84G4jPKpz1tukG0z96XKMqY
+
+Because it isn't signed, Windows will probably pop up a warning box.
+There is a "Run Anyway" button you can click, but it doesn't show up until you click the "Show Details" button in the warning dialog.
+
+(Sorry I'm a bit vague on the labels for the buttons but Windows has only ever asked me once and I never thought to grab a screen-shot)
+
+## If you have a supported Camera Model
+1. Ensure your camera is "ready" to be connected to (connect USB, etc).  Basically go thru the steps you normally would to have it work with Imaging Edge Remote (but don't run Remote)
+2. Run your favorite ASCOM enabled software and go to the camera setup screen.
+3. Choose "Sony Mirrorless Camera" from the "ASCOM Camera Chooser" dialog and hit the "Properties..." button.
+4. If your camera is found, it'll appear in the "Camera" list.  Select it.
+5. Choose the "Personality" of the app you're running.  Currently, this is one of "APT", "N.I.N.A", or "SharpCap".  The personality changes the way the driver responds to the application slightly and may limit some of your choices (for example, APT supports both RGB and RAW images, SharpCap supports BGR and RAW, and NINA only supports RAW).
+6. Choose whether you want to use the camera's LiveView mode for preview images (if you leave the box unchecked the camera will take real photos)
+7. Choose whether you want to save the files downloaded by the camera "untouched" on your hard-drive.  (you'll need to select a directory/location to save them)
+
+The content on the right-hand-side is for diagnostics and only shows up when the driver is connected to the camera.
+The "Diagnostics" checkbox enables ASCOM logging for the ASCOM part of the driver.  It is normal to leave this OFF.  If we need this information we'll ask you to enable it.
+
+## If you don't have a supported Camera Model
+Download and install the driver as per above.
+
+1. Ensure your camera is "ready" to be connected to (connect USB, etc). Basically go thru the steps you normally would to have it work with Imaging Edge Remote (but don't run Remote)
+1. In the "Search" box next to the Windows "Start" button, type "cmd" and press enter.
+2. Navigate to the folder that contains this driver - for a default install this should be "c:\Program Files (x86)\Common Files\ASCOM\Camera\"
+3. Run the "SonyCameraInfo" utility
+
+If the camera is found, the utility will try to take two photos:
+* First it will try to use the "LiveView" feature to take a quick preview - depending on the camera that may or may not work
+* Second it will try to take a normal photo - it may ask you to adjust settings on the camera
+
+The purpose of these tests is to determine how big your camera sensor is (this info is needed by the ASCOM driver)
+
+When I get the information I'll update the driver to add support for the camera and publish a new version.
+
+### Examples:
+Example 1 - Running the utility with no camera connected (or at least detected)
+
+    C:\Users\YourNameHere>cd "\Program Files (x86)\Common Files\ASCOM\Camera"
+    C:\Program Files (x86)\Common Files\ASCOM\Camera>SonyCameraInfo.exe
+    Sony Camera Info
+    ~~~~~~~~~~~~~~~~
+
+    Enumerating connected devices...0 portable devices found
+    C:\Program Files (x86)\Common Files\ASCOM\Camera>
+
+Example 2 - Running the utility with a _known_ camera model connected
+
+    C:\Users\YourNameHere>cd "\Program Files (x86)\Common Files\ASCOM\Camera"
+    C:\Program Files (x86)\Common Files\ASCOM\Camera>SonyCameraInfo.exe
+    Sony Camera Info
+    ~~~~~~~~~~~~~~~~
+
+    Enumerating connected devices...1 portable devices found
+
+    --------------------------------------
+    Device #1
+      Manufacturer: Sony Corporation
+      Model:        ILCE-6400
+      Connection:   Connected
+      Get Info:     This device is already known
+
+    C:\Program Files (x86)\Common Files\ASCOM\Camera>
+
+Example 3 - Running the utility with a _new_ (unknown) camera model connected
+
+    C:\Users\YourNameHere>cd "\Program Files (x86)\Common Files\ASCOM\Camera"
+    C:\Program Files (x86)\Common Files\ASCOM\Camera>SonyCameraInfo.exe
+    Sony Camera Info
+    ~~~~~~~~~~~~~~~~
+
+    Enumerating connected devices...1 portable devices found
+
+    --------------------------------------
+    Device #1
+      Manufacturer: Sony Corporation
+      Model:        ILCE-7RM4
+      Connection:   Connected
+      Get Info:     Currently unknown device:  - attempt to determine image resolution...
+        Shutter speed set to: 1/60"
+        Storage mode set to:  RAW
+        Asking camera to take test shots (1 x preview, 1 x full-resolution)...
+
+      Please email the following info to: retrodotkiwi@gmail.com
+
+        Manufacturer:           Sony Corporation
+        Model:                  ILCE-7RM4
+        Preview image width:    1024px
+        Preview image height:   680px
+        Full-size image width:  9600px
+        Full-size image height: 6376px
+
+    C:\Program Files (x86)\Common Files\ASCOM\Camera>

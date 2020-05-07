@@ -1,6 +1,6 @@
 # Welcome to the ASCOMSonyCameraDriver wiki!
 
-More to come, but for now, we have the following pages:
+More to come, but for now we have the following pages:
 
 * [[Installation|Installation]]
   * On a supported camera

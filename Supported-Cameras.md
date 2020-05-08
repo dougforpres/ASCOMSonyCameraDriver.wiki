@@ -16,4 +16,6 @@
 ⚪ Not Supported
 ⚫ Supported
 
+LiveView on all currently supported cameras returns a 1024x680 preview image that mirrors what is shown on the camera LCD/Viewfinder (without overlays), so is useful especially when using focus-assist.  The preview is small enough that applications like APT can update the image multiple times a second.
+
 If your camera is not listed but works with the Sony Imaging Edge Remote software over a USB connection, we should be able to add it here.

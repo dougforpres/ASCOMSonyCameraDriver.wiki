@@ -16,4 +16,4 @@
 ⚪ Not Supported
 ⚫ Supported
 
-If your camera is not listed but works with the Sony Imaging Edge Remote software, we should be able to add it here.
+If your camera is not listed but works with the Sony Imaging Edge Remote software over a USB connection, we should be able to add it here.

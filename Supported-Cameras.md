@@ -7,6 +7,7 @@
 |a7       | Sony α7        | ⚪ | |
 |a7 III   | Sony α7 Mk III | ⚫ | |
 |a7R      | Sony α7R       | ⚫ | |
+|a7R II   | Sony α7R Mk II | ⚫ | |
 |a7R IV   | Sony α7R Mk IV | ⚫ | |
 |a7S      | Sony α7S       | ⚫ | |
 |a7S II   | Sony α7S Mk II | ⚫ | |

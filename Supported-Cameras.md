@@ -1,18 +1,18 @@
-| Model   | Name           | Supports LiveView | Notes |
-|---------|----------------|:-----------------:|-------|
-|a6000    | Sony α6000     | ⚪ | |
-|a6300    | Sony α6300     | ⚫ | |
-|a6400    | Sony α6400     | ⚫ | |
-|a6500    | Sony α6500     | ⚫ | |
-|a7       | Sony α7        | ⚪ | |
-|a7 III   | Sony α7 Mk III | ⚫ | |
-|a7R      | Sony α7R       | ⚫ | |
-|a7R II   | Sony α7R Mk II | ⚫ | |
-|a7R IV   | Sony α7R Mk IV | ⚫ | |
-|a7S      | Sony α7S       | ⚫ | |
-|a7S II   | Sony α7S Mk II | ⚫ | |
-|77M2     | Sony α77 Mk II | ? | (needs confirmation) |
-|         | Your Camera    | ? | |
+| Model     | Name           | Supports LiveView | Notes |
+|-----------|----------------|:-----------------:|-------|
+|ILCE-6000  | Sony α6000     | ⚪ | |
+|ILCE-6300  | Sony α6300     | ⚫ | |
+|ILCE-6400  | Sony α6400     | ⚫ | |
+|ILCE-6500  | Sony α6500     | ⚫ | |
+|ILCE-7     | Sony α7        | ⚪ | |
+|ILCE-7M3   | Sony α7 Mk III | ⚫ | |
+|ILCE-7R    | Sony α7R       | ⚫ | |
+|ILCE-7RM2  | Sony α7R Mk II | ⚫ | |
+|ILCE-7RM4  | Sony α7R Mk IV | ⚫ | |
+|ILCE-7S    | Sony α7S       | ⚫ | |
+|ILCE-7SM2  | Sony α7S Mk II | ⚫ | |
+|ILCA-77M2  | Sony α77 Mk II | ? | (anyone willing to help confirm?) |
+|           | Your Camera    | ? | |
 
 ⚪ Not Supported
 ⚫ Supported

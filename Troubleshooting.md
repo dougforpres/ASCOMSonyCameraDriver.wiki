@@ -1,5 +1,9 @@
 At the moment there isn't a lot of local troubleshooting that can be done, but the driver generates one or two log files that are very useful when reporting issues.
 
+## Camera works in Sony Imaging Edge Remote, but not detected by driver
+A couple of users have reported this problem.  For both, the solution was to reinstall the Sony Imaging Edge software suite.  That seems to have fixed the problem.
+I suspect this is because the Sony installer sets up the USB to work in MTP mode for the Sony devices.
+
 ## The ASCOM Driver Log
 This is automatically created when you check the "Diagnostics" box in the driver setup dialog in APT/NINA/SharpCap.
 It generates a new file every time the driver is loaded (normally every time you connect to the camera).

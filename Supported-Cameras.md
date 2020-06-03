@@ -1,7 +1,7 @@
 | Model     | Name            | Supports LiveView | Notes |
 |-----------|-----------------|:-----------------:|-------|
 |ILCE-6000  | Sony α6000      | ⚪ | |
-|ILCE-6300  | Sony α6300      | ⚫ | Possible issues with LiveView, need testers! |
+|ILCE-6300  | Sony α6300      | ⚫ | My beta tester with an a6300 is having difficulty getting the LiveView function to work properly (the USB connection freezes after a single frame is taken).  I'd like to get more a6300 examples to see if it's just a case of one bad camera, or something with that specific model (of course, it works just fine with the Sony Remote software :( ) |
 |ILCE-6400  | Sony α6400      | ⚫ | |
 |ILCE-6500  | Sony α6500      | ⚫ | |
 |ILCE-7     | Sony α7         | ⚪ | |

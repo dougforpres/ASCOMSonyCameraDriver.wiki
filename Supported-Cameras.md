@@ -12,7 +12,7 @@
 |ILCE-7RM4  | Sony α7R Mk IV  | ⚫ | |
 |ILCE-7S    | Sony α7S        | ⚫ | |
 |ILCE-7SM2  | Sony α7S Mk II  | ⚫ | |
-|ILCA-77M2  | Sony α77 Mk II  | ? | (anyone willing to help confirm?) |
+|ILCA-77M2  | Sony α77 Mk II  | ⚫ | |
 |           | Your Camera     | ? | |
 
 ⚪ Not Supported

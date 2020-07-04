@@ -2,7 +2,7 @@
 |-----------|-----------------|:-----------------:|-------|
 |ILCE-5000  | Sony α5000      | ⚪ | Coming Soon |
 |ILCE-6000  | Sony α6000      | ⚪ | |
-|ILCE-6300  | Sony α6300      | ⚪ | Although it works on Sony Remote software, broken for this driver* |
+|ILCE-6300  | Sony α6300      | ⚪ | See notes* |
 |ILCE-6400  | Sony α6400      | ⚫ | |
 |ILCE-6500  | Sony α6500      | ⚫ | |
 |ILCE-7     | Sony α7         | ⚪ | |

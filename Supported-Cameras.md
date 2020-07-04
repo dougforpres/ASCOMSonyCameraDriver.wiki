@@ -2,7 +2,7 @@
 |-----------|-----------------|:-----------------:|-------|
 |ILCE-5000  | Sony α5000      | ⚪ | Coming Soon |
 |ILCE-6000  | Sony α6000      | ⚪ | |
-|ILCE-6300  | Sony α6300      | ⚪ | See notes* |
+|ILCE-6300  | Sony α6300      | ⚪ | #1 |
 |ILCE-6400  | Sony α6400      | ⚫ | |
 |ILCE-6500  | Sony α6500      | ⚫ | |
 |ILCE-7     | Sony α7         | ⚪ | |
@@ -19,11 +19,13 @@
 ⚪ Not Supported
 ⚫ Supported
 
-    * On the a6300 the camera returns one liveview image then hangs.
-      In order to find out what's up I'll need to either get my hands
-      on an a6300 or find a kind soul who is prepared to install some
-      USB sniffing software that (at least in the past) has the potential
-      to disable USB keyboard/mouse.
+Notes:
+
+    1. On the a6300 the camera returns one liveview image then hangs.
+       In order to find out what's up I'll need to either get my hands
+       on an a6300 or find a kind soul who is prepared to install some
+       USB sniffing software that (at least in the past) has the potential
+       to disable USB keyboard/mouse.
 
 LiveView on all currently supported cameras returns a 1024x680 preview image that mirrors what is shown on the camera LCD/Viewfinder (without overlays), so is useful especially when using focus-assist.  The preview is small enough that applications like APT can update the image multiple times a second.
 

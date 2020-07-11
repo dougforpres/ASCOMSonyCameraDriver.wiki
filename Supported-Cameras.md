@@ -6,6 +6,7 @@
 |ILCE-6400  | Sony α6400      | ⚫ | |
 |ILCE-6500  | Sony α6500      | ⚫ | |
 |ILCE-7     | Sony α7         | ⚪ | |
+|ILCE-7M2   | Sony α7 Mk II   | ⚫ | |
 |ILCE-7M3   | Sony α7 Mk III  | ⚫ | |
 |ILCE-7R    | Sony α7R        | ⚫ | |
 |ILCE-7RM2  | Sony α7R Mk II  | ⚫ | |

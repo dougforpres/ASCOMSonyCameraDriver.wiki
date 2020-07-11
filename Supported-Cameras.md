@@ -1,6 +1,6 @@
 | Model     | Name            | Supports LiveView | Notes |
 |-----------|-----------------|:-----------------:|-------|
-|ILCE-5000  | Sony α5000      | ⚪ | Coming Soon |
+|ILCE-5000  | Sony α5000      | ⚪ | |
 |ILCE-6000  | Sony α6000      | ⚪ | |
 |ILCE-6300  | Sony α6300      | ⚪ | #1 |
 |ILCE-6400  | Sony α6400      | ⚫ | |

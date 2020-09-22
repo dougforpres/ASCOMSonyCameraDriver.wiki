@@ -6,6 +6,24 @@ Below are some things that might help:
 ## Image Quality
 Best image quality is RAW - this is called "RGGB" in the driver setup.
 
+## Image Cropping
+By default, the driver _does not_ crop the RGGB data coming from the camera.  It gives you "all of the pixels".
+If you want the driver to deliver an RGGB image that is cropped to (hopefully) be the same resolution as those Photoshop/etc would display, then you need to manually edit a registry setting.  (This can be useful if you want to import some of the ARW files as well as the FITS files from your favorite app).
+
+1. START -> Run -> `regedit`
+2. Navigate to `HKEY_LOCAL_MACHINE\Software\retro.kiwi\SonyMTPCamera.dll\Cameras\Sony Corporation\{your camera model here}`
+3. Right click on right-hand side and choose "New -> DWORD (32-bit) Value"
+4. Type `Crop Mode` as the name and hit Enter
+5. Hit Enter a second time and you should get an dialog that lets you type a value in
+6. Type `1` and hit Enter (no need to worry about Decimal/Hexadecimal)
+7. Close Registry Editor
+
+### FYI - If you care
+|Crop Mode|Meaning|
+|---------|-------|
+| 0 | No crop, show me _all_ the pixels (Default) |
+| 1 | Automatic, show me the pixels the camera wants me to see |
+
 ## Saving the raw files received from camera
 If your workflow doesn't yet include processing FIT files, you can have the driver save the raw received files to a folder on your computer.
 

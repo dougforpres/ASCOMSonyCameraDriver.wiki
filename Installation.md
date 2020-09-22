@@ -1,6 +1,14 @@
 The installer is currently stored in my Google Drive:
 
+### 32-bit only driver
+
+This driver only works with the 32-bit applications
+
 https://drive.google.com/open?id=11CH1pfbIp84G4jPKpz1tukG0z96XKMqY
+
+### 32/64-bit driver coming soon
+
+The new "supports both 32 and 64-bit apps" version of the driver is in closed beta testing at the moment.  If you'd like to try it out, email me at `retrodotkiwi {at} gmail {dot} com`.
 
 Because it isn't signed, Windows will probably pop up a warning box.
 There is a "Run Anyway" button you can click, but it doesn't show up until you click the "Show Details" button in the warning dialog.

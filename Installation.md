@@ -1,19 +1,37 @@
+### FYI: Windows Security Popup
+
+Because the driver isn't signed, Windows will probably pop up a warning box.
+There is a "Run Anyway" button you can click, but it doesn't show up until you click the "Show Details" button in the warning dialog.
+
+(Sorry I'm a bit vague on the labels for the buttons but Windows has only ever asked me once and I never thought to grab a screen-shot)
+
+## Installer
+
 The installer is currently stored in my Google Drive:
 
 ### 32-bit only driver
 
-This driver only works with the 32-bit applications
+This is the version that's been available since early 2020.  It only works with the 32-bit applications.
 
 https://drive.google.com/open?id=11CH1pfbIp84G4jPKpz1tukG0z96XKMqY
 
 ### 32/64-bit driver coming soon
 
-The new "supports both 32 and 64-bit apps" version of the driver is in closed beta testing at the moment.  If you'd like to try it out, email me at `retrodotkiwi {at} gmail {dot} com`.
+This version will be released soon after enough people confirm it has no issues.  It will work with both 32 and 64-bit applications.
+If you'd like to try it out, email me at `retrodotkiwi {at} gmail {dot} com`.
 
-Because it isn't signed, Windows will probably pop up a warning box.
-There is a "Run Anyway" button you can click, but it doesn't show up until you click the "Show Details" button in the warning dialog.
+#### Upgrading from the older 32-bit driver to the new 32/64-bit version.
 
-(Sorry I'm a bit vague on the labels for the buttons but Windows has only ever asked me once and I never thought to grab a screen-shot)
+If this is the first time installing the 32/64-bit version after you have previously installed the 32-bit driver, there are a couple of manual steps you need to perform in order to avoid "weirdness".
+
+* The driver DLL is usually installed to `C:\Program Files (x86)\Common Files\ASCOM\Camera`
+* The support DLL's are NO LONGER installed there, they're installed in the Windows 32/64 bit system directories
+* After running the new installer, please go to `C:\Program Files (x86)\Common Files\ASCOM\Camera` and remove any of the following files that you see there:
+   - `SonyMTPCamera.dll`
+   - `turbojpeg.dll`
+   - `libraw.dll`
+
+(if those files are not removed, there is a good chance the 64-bit version won't work and you'll get N.I.N.A's pretty red error boxes)
 
 ## If you have a supported Camera Model
 1. Ensure your camera is "ready" to be connected to (connect USB, etc).  Basically go thru the steps you normally would to have it work with Imaging Edge Remote (but don't run Remote)

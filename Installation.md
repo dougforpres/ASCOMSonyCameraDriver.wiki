@@ -11,14 +11,16 @@ The installer is currently stored in my Google Drive:
 
 ### 32-bit only driver
 
-This is the version that's been available since early 2020.  It only works with the 32-bit applications.
+This is the version that's been available since early 2020.  It only works with the 32-bit applications.  I do not plan on releasing any more updates for this version.
 
 https://drive.google.com/open?id=11CH1pfbIp84G4jPKpz1tukG0z96XKMqY
 
-### 32/64-bit driver coming soon
+### 32/64-bit driver (limited testing in 64-bit mode)
 
-This version will be released soon after enough people confirm it has no issues.  It will work with both 32 and 64-bit applications.
-If you'd like to try it out, email me at `retrodotkiwi {at} gmail {dot} com`.
+This is the go-forward version of the driver.  It should work fine with 32-bit applications, though only limited testing has been performed with 64-bit applications - specifically N.I.N.A 64-bit (so far, so good though!).  If you have any issues, please report them to me, I can't fix what I don't know about.
+64-bit support is super helpful for those of you with the a7R series and the large amount of memory needed to process its images.
+
+https://drive.google.com/file/d/1BLcma8Gp9Qw_0cqzKM5Zz3w0Xx9u_SUv
 
 #### Upgrading from the older 32-bit driver to the new 32/64-bit version.
 

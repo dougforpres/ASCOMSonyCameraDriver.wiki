@@ -3,6 +3,7 @@
 |ILCE-5000  | Sony α5000      | ⚫ | ⚪ | |
 |ILCE-5100  | Sony α5100      | ⚫ | ⚪ | |
 |ILCE-6000  | Sony α6000      | ⚫ | ⚪ | |
+|ILCE-6100  | Sony α6100      | ⚫ | ⚫ | (coming soon) |
 |ILCE-6300  | Sony α6300      | ⚫ | ⚫ | |
 |ILCE-6400  | Sony α6400      | ⚫ | ⚫ | |
 |ILCE-6500  | Sony α6500      | ⚫ | ⚫ | |

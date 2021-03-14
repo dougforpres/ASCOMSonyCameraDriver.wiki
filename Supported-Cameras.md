@@ -1,5 +1,5 @@
 | Model     | Name                | Supported | Supports LiveView | Driver | Notes |
-|-----------|---------------------|:---------:|:-----------------:| MTP |-------|
+|-----------|---------------------|:---------:|:-----------------:|--------|-------|
 |DSC-RX10M4 | Sony DSC RX10 Mk IV | ⚫ | ⚪ | MTP | (coming soon) |
 |ILCE-5000  | Sony α5000          | ⚫ | ⚪ | MTP | |
 |ILCE-5100  | Sony α5100          | ⚫ | ⚪ | MTP | |

@@ -1,10 +1,10 @@
 | Model     | Name                | Supported | Supports LiveView | Driver | Notes |
 |-----------|---------------------|:---------:|:-----------------:|--------|-------|
-|DSC-RX10M4 | Sony DSC RX10 Mk IV | ⚫ | ⚪ | MTP | (coming soon) |
+|DSC-RX10M4 | Sony DSC RX10 Mk IV | ⚫ | ⚪ | MTP | |
 |ILCE-5000  | Sony α5000          | ⚫ | ⚪ | MTP | |
 |ILCE-5100  | Sony α5100          | ⚫ | ⚪ | MTP | |
 |ILCE-6000  | Sony α6000          | ⚫ | ⚪ | MTP | |
-|ILCE-6100  | Sony α6100          | ⚫ | ⚫ | MTP | (coming soon) |
+|ILCE-6100  | Sony α6100          | ⚫ | ⚫ | MTP | |
 |ILCE-6300  | Sony α6300          | ⚫ | ⚫ | MTP | |
 |ILCE-6400  | Sony α6400          | ⚫ | ⚫ | MTP | |
 |ILCE-6500  | Sony α6500          | ⚫ | ⚫ | MTP | |
@@ -15,10 +15,10 @@
 |ILCE-7R    | Sony α7R            | ⚫ | ⚫ | MTP | |
 |ILCE-7RM2  | Sony α7R Mk II      | ⚫ | ⚫ | MTP | |
 |ILCE-7RM3  | Sony α7R Mk III     | ⚫ | ⚫ | MTP | |
-|ILCE-7RM4  | Sony α7R Mk IV      | ⚫ | ⚫ | MTP/libusbK | |
+|ILCE-7RM4  | Sony α7R Mk IV      | ⚫ | ⚫ | MTP | libusbK in future |
 |ILCE-7S    | Sony α7S            | ⚫ | ⚫ | MTP | |
 |ILCE-7SM2  | Sony α7S Mk II      | ⚫ | ⚫ | MTP | |
-|ILCE-7SM3  | Sony α7S Mk III     | ⚫ | ⚫ | MTP/libusbK | (coming soon) |
+|ILCE-7SM3  | Sony α7S Mk III     | ⚫ | ⚫ | MTP | libusbK in future |
 |ILCA-77M2  | Sony α77 Mk II      | ⚫ | ⚫ | MTP | |
 |ILCA-99M2  | Sony α99 Mk II      | ⚫ | ⚫ | MTP | |
 |SLT-A58    | Sony SLT-A58        | ⚫ | ⚪ | MTP | |

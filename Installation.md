@@ -15,9 +15,9 @@ This is the version that's been available since early 2020.  It only works with 
 
 https://drive.google.com/open?id=11CH1pfbIp84G4jPKpz1tukG0z96XKMqY
 
-### 32/64-bit driver (limited testing in 64-bit mode)
+### 32/64-bit driver
 
-This is the go-forward version of the driver.  It should work fine with 32-bit applications, though only limited testing has been performed with 64-bit applications - specifically N.I.N.A 64-bit (so far, so good though!).  If you have any issues, please report them to me, I can't fix what I don't know about.
+This is the go-forward version of the driver.  It should work fine with 32-bit applications, but if you have a 32-bit OS you will need to use the older 32-bit version.  If you have any issues, please report them to me, I can't fix what I don't know about.
 64-bit support is super helpful for those of you with the a7R series and the large amount of memory needed to process its images.
 
 https://drive.google.com/file/d/1BLcma8Gp9Qw_0cqzKM5Zz3w0Xx9u_SUv
@@ -28,7 +28,7 @@ If this is the first time installing the 32/64-bit version after you have previo
 
 * The driver DLL is usually installed to `C:\Program Files\Common Files\ASCOM\Camera`
 * The support DLL's are NO LONGER installed there, they're installed in the Windows 32/64 bit system directories
-* After running the new installer, please go to `C:\Program Files (x86)\Common Files\ASCOM\Camera` and remove any of the following files that you see there:
+* After running the new installer, please go to `C:\Program Files (x86)\Common Files\ASCOM\Camera` (note the "(x86)" part) and remove any of the following files that you see there:
    - `SonyMTPCamera.dll`
    - `turbojpeg.dll`
    - `libraw.dll`
@@ -45,7 +45,7 @@ If this is the first time installing the 32/64-bit version after you have previo
 7. Choose whether you want to save the files downloaded by the camera "untouched" on your hard-drive.  (you'll need to select a directory/location to save them)
 
 The content on the right-hand-side is for diagnostics and only shows up when the driver is connected to the camera.
-The "Diagnostics" checkbox enables ASCOM logging for the ASCOM part of the driver.  It is normal to leave this OFF.  If we need this information we'll ask you to enable it.
+The "Diagnostics" checkbox enables ASCOM logging for the ASCOM part of the driver.  It is normal to leave this OFF.  If I need this information I'll ask you to enable it.
 
 ## If you don't have a supported Camera Model
 Download and install the driver as per above.

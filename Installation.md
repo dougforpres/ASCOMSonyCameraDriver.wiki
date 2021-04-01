@@ -20,7 +20,12 @@ https://drive.google.com/open?id=11CH1pfbIp84G4jPKpz1tukG0z96XKMqY
 This is the go-forward version of the driver.  It should work fine with 32-bit applications, but if you have a 32-bit OS you will need to use the older 32-bit version.  If you have any issues, please report them to me, I can't fix what I don't know about.
 64-bit support is super helpful for those of you with the a7R series and the large amount of memory needed to process its images.
 
+#### Prior to 4/1/2021 version - hosted on Google Drive
+(for reasons unknown to me, Google Drive started complaining that the driver couldn't be scanned for viruses and wouldn't let me upload any new versions, so I switched to MS OneDrive)
 https://drive.google.com/file/d/1BLcma8Gp9Qw_0cqzKM5Zz3w0Xx9u_SUv
+
+#### Latest version - hosted on OneDrive (Microsoft)
+https://1drv.ms/u/s!Aj9wscZtY65oojd7FryJKDbpuWz6?e=1TcE7z
 
 #### Upgrading from the older 32-bit driver to the new 32/64-bit version.
 

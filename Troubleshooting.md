@@ -29,7 +29,10 @@ It is suggested to only enable the log when you need to.
 3. Type: `SonyCameraInfo.exe /d1` to enable logging, or `SonyCameraInfo.exe /d0` to disable logging
 4. Restart the application that uses the driver - you should see the log file show up
 
-When logging is enabled, the driver should create a file on your Desktop called "sonycamera.txt".
+When logging is enabled, the driver should create a file in your home folder called "sonycamera.txt".
+(your home folder is usually something like `C:\Users\<your name>`, i.e. "C:\Users\Doug").
+
+If you'd like the file to show up on your Desktop instead, use "The Old Way" (below) and set the "Logfile Name" to `%HOMEDRIVE%%HOMEPATH%\Desktop\sonycamera.txt`
 
 Note: It is suggested that you delete the prior log file before starting your application each time... it'll keep the size down and make things less complicated if you need to upload the log for troubleshooting.
 

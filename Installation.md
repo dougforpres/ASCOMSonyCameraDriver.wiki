@@ -17,7 +17,7 @@ The installer is currently stored in my Google Drive or Microsoft OneDrive:
 ⚪ Not Supported ⚫ Supported
 
 ### 32-bit only driver notes
-I do not plan on releasing any more updates for this version.
+I do not plan on releasing any more updates for this version.  This will work on the 32-bit version of Windows.  Use the 32/64-bit version if you have 64-bit Windows. 
 
 Files are installed in `C:\Program Files (x86)\Common Files\ASCOM\Camera`
 

@@ -6,5 +6,6 @@
 | NINA     | ⚫ | ⚫ | ⚪ | |
 | SharpCap | ⚫ | ⚫ | ⚪ | |
 | TheSkyX  | ⚫ | ? | ? | (3rd Party Tested) |
+| Astroart | ⚫ | ? | ? | Minimal testing to confirm it takes a photo |
 | Sequence Generator Pro | ? | ? | ? | |
 | ??? | ? | ? | ? |

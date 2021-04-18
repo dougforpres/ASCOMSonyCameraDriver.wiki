@@ -9,20 +9,16 @@ There is a "Run Anyway" button you can click, but it doesn't show up until you c
 
 The installer is currently stored in my Google Drive or Microsoft OneDrive:
 
-|32-bit apps|64-bit apps|Version Number|Download Link|Change Log|
-|:---------:|:---------:|--------------|-------------|----------|
-|⚫|⚪|1.0.0.16|https://drive.google.com/open?id=11CH1pfbIp84G4jPKpz1tukG0z96XKMqY|[link](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10016)|
-|⚫|⚫|1.0.0.24|https://1drv.ms/u/s!Aj9wscZtY65oojd7FryJKDbpuWz6?e=1TcE7z|[link](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10024)|
+|Version Number|32-bit apps|64-bit apps|Download Link|Change Log|Windows Version|Notes|
+|--------------|:---------:|:---------:|-------------|----------|---------------|-----|
+|1.0.0.24      |⚫|⚫|[MS OneDrive v1.0.0.24](https://1drv.ms/u/s!Aj9wscZtY65oojd7FryJKDbpuWz6?e=1TcE7z)|[1.0.0.24](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10024)|For 64-bit Windows only| |
+|1.0.0.26      |⚫|⚫|[MS OneDrive v1.0.0.26](https://1drv.ms/u/s!Aj9wscZtY65oojxx1yjBuoe23vWr?e=pbAlWX)|[1.0.0.26](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10026)|For both 32 and 64-bit Windows|Re-run SonyCameraInfo.exe|
 
 ⚪ Not Supported ⚫ Supported
 
-### 32-bit only driver notes
-I do not plan on releasing any more updates for this version.  This will work on the 32-bit version of Windows.  Use the 32/64-bit version if you have 64-bit Windows. 
-
-Files are installed in `C:\Program Files (x86)\Common Files\ASCOM\Camera`
-
-### Upgrading from the older 32-bit driver to the new 32/64-bit version.
+### Upgrading from the older (1.0.0.16 and prior) 32-bit only driver to the new 32/64-bit version.
 If this is the first time installing the 32/64-bit version after you have previously installed the 32-bit driver, there are a couple of manual steps you need to perform in order to avoid "weirdness".
+
 
 * The 32/64-bit driver is usually installed to `C:\Program Files\Common Files\ASCOM\Camera`
 * The support DLL's are NO LONGER installed there, they're installed in the Windows 32/64 bit system directories
@@ -32,6 +28,18 @@ If this is the first time installing the 32/64-bit version after you have previo
    - `libraw.dll`
 
 (if those files are not removed, there is a good chance the 64-bit version won't work and you'll get N.I.N.A's pretty red error boxes)
+
+### Note: Re-run SonyCameraInfo.exe
+If the Notes next to a version say to re-run SonyCameraInfo.exe, please do so.  This is because the driver needs to get more detail from the camera in order to work best.  See the instructions under "If you don't have a supported camera model".
+
+*Please send the reported info to me.  This will allow me to incorporate the data into the driver for future versions/users*
+
+#### Needed for 1.0.0.24
+- Supports cropping the full sensor image to the advertised image size.  In order to do this it needs to take another test shot.
+
+#### Needed for 1.0.0.26
+- Supports scanning the available exposure times so that the driver _can_ use the built-in exposure settings for very fast shots (like Bias/Flats) which allows much more accurate timing.
+- Supports scanning the available ISO values so that the driver _can_ allow an application to change the ISO/Gain value.
 
 ## Issues?
 If you have any issues, please report them to me, I can't fix what I don't know about.

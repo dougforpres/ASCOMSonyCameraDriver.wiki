@@ -12,7 +12,7 @@ The installer is currently stored in my Google Drive or Microsoft OneDrive:
 |Version Number|32-bit apps|64-bit apps|Download Link|Change Log|Windows Version|Notes|
 |--------------|:---------:|:---------:|-------------|----------|---------------|-----|
 |1.0.0.24      |⚫|⚫|[MS OneDrive v1.0.0.24](https://1drv.ms/u/s!Aj9wscZtY65oojd7FryJKDbpuWz6?e=1TcE7z)|[1.0.0.24](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10024)|For 64-bit Windows only| |
-|1.0.0.26      |⚫|⚫|[MS OneDrive v1.0.0.26](https://1drv.ms/u/s!Aj9wscZtY65oojxx1yjBuoe23vWr?e=pbAlWX)|[1.0.0.26](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10026)|For both 32 and 64-bit Windows|Re-run SonyCameraInfo.exe|
+|1.0.0.26      |⚫|⚫|[MS OneDrive v1.0.0.26](https://1drv.ms/u/s!Aj9wscZtY65oojxx1yjBuoe23vWr?e=pbAlWX)|[1.0.0.26](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10026)|For both 32 and 64-bit Windows|1. Re-run SonyCameraInfo.exe, 2. See note about vs redistributables|
 
 ⚪ Not Supported ⚫ Supported
 
@@ -29,7 +29,7 @@ If this is the first time installing the 32/64-bit version after you have previo
 
 (if those files are not removed, there is a good chance the 64-bit version won't work and you'll get N.I.N.A's pretty red error boxes)
 
-### Note: Re-run SonyCameraInfo.exe
+### Note 1: Re-run SonyCameraInfo.exe
 If the Notes next to a version say to re-run SonyCameraInfo.exe, please do so.  This is because the driver needs to get more detail from the camera in order to work best.  See the instructions under "If you don't have a supported camera model".
 
 *Please send the reported info to me.  This will allow me to incorporate the data into the driver for future versions/users*
@@ -40,6 +40,19 @@ If the Notes next to a version say to re-run SonyCameraInfo.exe, please do so.  
 #### Needed for 1.0.0.26
 - Supports scanning the available exposure times so that the driver _can_ use the built-in exposure settings for very fast shots (like Bias/Flats) which allows much more accurate timing.
 - Supports scanning the available ISO values so that the driver _can_ allow an application to change the ISO/Gain value.
+
+### Note 2: Visual Studio (VS) Redistributables
+The latest versions (1.0.0.24 and on) include a new (actually quite old) USB driver that Sony use for their camera SDK.  Although I do not use it at present, the support files are installed in preparation.
+
+If you get an error reporting that `MSVCP120.dll` is missing when running `SonyCameraInfo.exe` or your Astro app suddenly says it cannot load the driver after upgrading, you may be missing a couple of Microsoft-provided updates.
+
+These updates can be downloaded from Microsoft at the link below.
+
+https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0
+
+Be sure to download and install _BOTH_ the `x86` and `x64` versions of the "2015, 2017 and 2019 redistributable files" (vc_redist.x86.exe, and vc_redist.x64.exe).  After they're installed, the driver and `SonyCameraInfo.exe` should work properly.
+
+Once the installer has been updated to include these automatically I'll update these instructions.
 
 ## Issues?
 If you have any issues, please report them to me, I can't fix what I don't know about.

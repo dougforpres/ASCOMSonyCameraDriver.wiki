@@ -42,20 +42,9 @@ If the Notes next to a version say to re-run SonyCameraInfo.exe, please do so.  
 - Supports scanning the available ISO values so that the driver _can_ allow an application to change the ISO/Gain value.
 
 ### Note 2: Visual Studio (VS) Redistributables
-If you have problems loading the driver (errors indicating it cannot be loaded, or that `MSVSP120.dll` is missing) it could be because some Visual C++ files need to be installed.  They are not currently included in the installer.
+If you have problems loading the driver (errors indicating it cannot be loaded, or that `MSVSP120.dll` is missing) it could be because some Visual C++ files need to be installed.  They are not currently included in the installer.  See the following section from the Troubleshooting page.
 
-If you get an error reporting that `MSVCP120.dll` is missing when running `SonyCameraInfo.exe` or your Astro app suddenly says it cannot load the driver after upgrading, you may be missing a couple of Microsoft-provided updates.
-
-These updates can be downloaded from Microsoft at the link below.
-
-https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0
-
-The `x64` version should contain all the files needed for a 64-bit Windows computer (the norm), the `x86` version should only be needed if you have a 32-bit Windows installation.
-
-It is most probable that you'd need the "Visual Studio 2013 (VC++ 12.0)" redistributable (this is the version that contains `MSVCP120.dll`).
-
-If that doesn't work, try the "Visual Studio 2015, 2017 and 2019" version.
-
+[Troubleshooting: If the driver won't load](https://github.com/dougforpres/ASCOMSonyCameraDriver/wiki/Troubleshooting#driver-wont-load).
 
 Once the installer has been updated to include these automatically I'll update these instructions.
 

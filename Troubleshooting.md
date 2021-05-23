@@ -4,6 +4,9 @@ At the moment there isn't a lot of local troubleshooting that can be done, but t
 A couple of users have reported this problem.  For both, the solution was to reinstall the Sony Imaging Edge software suite.  That seems to have fixed the problem.
 I suspect this is because the Sony installer sets up the USB to work in MTP mode for the Sony devices.
 
+### Latest Sony cameras (A7RIV, A7SIII, and probably any newer ones).
+Sony have changed the default OS driver they use to talk to these camera models.  They _DO_ still work with the driver, but you need to tell Windows to use it's built-in "MTP" driver otherwise the camera won't be detected.  When the MTP driver is being used for these cameras, the Sony Remote software _will not_ be able to see them.
+
 ## Driver won't load
 If your imaging app complains that it cannot load the driver, or you get a complicated error message when trying to click the "Properties" button in the ASCOM chooser, try this:
 

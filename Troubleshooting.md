@@ -4,6 +4,43 @@ At the moment there isn't a lot of local troubleshooting that can be done, but t
 A couple of users have reported this problem.  For both, the solution was to reinstall the Sony Imaging Edge software suite.  That seems to have fixed the problem.
 I suspect this is because the Sony installer sets up the USB to work in MTP mode for the Sony devices.
 
+## Driver won't load
+If your imaging app complains that it cannot load the driver, or you get a complicated error message when trying to click the "Properties" button in the ASCOM chooser, try this:
+
+Run the `SonyCameraInfo.exe` app.  This is normally located in the `C:\Program Files\Common Files\ASCOM\Camera`.  _This must be run from the command-line - if you run it by double-clicking you won't get time to read the output_.
+1. Find the program using Windows Explorer
+2. Click "START" then "Run" (or just press Windows-R)
+3. Type `cmd` and press OK
+4. _DRAG_ the `SonyCameraInfo.exe` from Explorer to the command window - you should see something like `C:\Users\yourname>"C:\Program Files\Common Files\ASCOM\Camera\SonyCameraInfo.exe"`
+5. Press Enter
+
+Here's what the output looks like on my computer:
+
+    C:\Users\dougf>"C:\Program Files\Common Files\ASCOM\Camera\SonyCameraInfo.exe"
+    Sony Camera Info
+    ~~~~~~~~~~~~~~~~
+    
+    Loaded 'turbojpeg.dll' from 'C:\WINDOWS\SYSTEM32\turbojpeg.dll'
+    Loaded 'libraw.dll' from 'C:\WINDOWS\SYSTEM32\libraw.dll'
+    Loaded 'SonyMTPCamera.dll' from 'C:\WINDOWS\SYSTEM32\SonyMTPCamera.dll'
+      Product Name:    Sony MTP Camera Driver
+      Product Version: 1.0.0.27
+    
+    Scanning for Cameras
+    
+    ...
+
+If it pops up a message-box telling you that a file `MSVCP120.dll` couldn't be loaded, you need to install the *VC 2013 Redistributable*.
+This can be found on the Microsoft support website:
+
+https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0
+
+1. Look for the _Visual Studio 2013 (VC++ 12.0)_ heading and click on the _first_ link: *Microsoft Visual C++ Redistributable Packages for Visual Studio 2013*.
+2. Choose your language, and select either the 64-bit version (x64) if you have a 64-bit version of Windows, or the 32-bit version (x86) if you have an older 32-bit version of Windows.
+3. Once it has downloaded, double-click on the installer to install the code.
+
+Hopefully this will fix your problem.
+
 ## The ASCOM Driver Log
 This is automatically created when you check the "Diagnostics" box in the driver setup dialog in APT/NINA/SharpCap.
 It generates a new file every time the driver is loaded (normally every time you connect to the camera).

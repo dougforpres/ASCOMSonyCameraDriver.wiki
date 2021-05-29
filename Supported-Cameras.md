@@ -15,10 +15,10 @@
 |ILCE-7R    | Sony α7R            | ⚫ | ⚫ | MTP | |
 |ILCE-7RM2  | Sony α7R Mk II      | ⚫ | ⚫ | MTP | |
 |ILCE-7RM3  | Sony α7R Mk III     | ⚫ | ⚫ | MTP | |
-|ILCE-7RM4  | Sony α7R Mk IV      | ⚫ | ⚫ | MTP | libusbK in future |
+|ILCE-7RM4  | Sony α7R Mk IV      | ⚫ | ⚫ | MTP | Requires tweaks in Windows Device Manager |
 |ILCE-7S    | Sony α7S            | ⚫ | ⚫ | MTP | |
 |ILCE-7SM2  | Sony α7S Mk II      | ⚫ | ⚫ | MTP | |
-|ILCE-7SM3  | Sony α7S Mk III     | ⚫ | ⚫ | MTP | libusbK in future |
+|ILCE-7SM3  | Sony α7S Mk III     | ⚫ | ⚫ | MTP | Requires tweaks in Windows Device Manager |
 |ILCA-77M2  | Sony α77 Mk II      | ⚫ | ⚫ | MTP | |
 |ILCA-99M2  | Sony α99 Mk II      | ⚫ | ⚫ | MTP | |
 |SLT-A58    | Sony SLT-A58        | ⚫ | ⚪ | MTP | |
@@ -27,10 +27,26 @@
 ⚪ Not Supported
 ⚫ Supported
 
-Prior to the September 7, 2020 version of the driver, LiveView would not work on a6300/a6500.
-
 LiveView on all currently supported cameras returns a 1024x680 preview image that mirrors what is shown on the camera LCD/Viewfinder (without overlays), so is useful especially when using focus-assist.  The preview is small enough that applications like APT can update the image multiple times a second.
 
 If your camera is not listed but works with the Sony Imaging Edge Remote software over a USB connection, we should be able to add it here.  See the [[Installation|Installation]] page for how to get the info needed.
 
-Newer Sony models seem to have switched to using libusbK as the native driver in Windows.  The Mirrorless driver will soon have support for these libusbK mode connections.
+## Tweaking the Windows Device Manager for the latest Sony cameras (A7RIV and A7SIII to date)
+Newer Sony models seem to have switched to using libusbK as the native driver in Windows.
+- This driver cannot detect the camera when it is associated with libusbK.
+- The Sony Remote software cannot detect the camera when it is associated with this driver.
+
+(at some point I'll get some images in here)
+
+### To switch the camera to "MTP" mode in the Windows Device Manager
+1. Open the Windows Device Manager by clicking "Start" and typing `Device Manager`, then press ENTER.
+2. Double-click "libusbK devices" in the list (your camera must be plugged in and turned on)
+3. Your camera should appear, listed as something like "Sony Remote Camera"
+4. Double-click on the camera
+5. Select the `Driver` tab
+6. Click the `Update` button
+7. Click `Browse my computer for drivers`
+8. Click `Let me pick from a list of available drivers on my computer`
+9. Note the current setting - one of the entries should already be selected, most probably 'libusbK`.  You will need this info to go back to using the Sony Remote software (I personally have no experience of this part of the process, but I have been told by a number of users that they switch back and forth regularly)
+10. Select `MTP USB Device` and press `Next`, Windows will update the camera to use it's built-in MTP driver
+11. You may need to disconnect and reconnect the device to associate it with the new driver

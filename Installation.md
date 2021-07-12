@@ -9,10 +9,11 @@ There is a "Run Anyway" button you can click, but it doesn't show up until you c
 
 The installer is currently stored in my Google Drive or Microsoft OneDrive:
 
-|Version Number|32-bit apps|64-bit apps|Download Link|Change Log|Windows Version|Notes|
-|--------------|:---------:|:---------:|-------------|----------|---------------|-----|
-|1.0.0.24      |⚫|⚫|[MS OneDrive v1.0.0.24](https://1drv.ms/u/s!Aj9wscZtY65oojd7FryJKDbpuWz6?e=1TcE7z)|[1.0.0.24](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10024)|For 64-bit Windows only| |
-|1.0.0.29      |⚫|⚫|[MS OneDrive v1.0.0.29](https://1drv.ms/u/s!Aj9wscZtY65ookE5Z7Oj608J1MCT?e=dYIwMu)|[1.0.0.29](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10029)|For both 32 and 64-bit Windows|See note about VS Redistributables|
+|Version Number |32-bit apps|64-bit apps|Download Link|Change Log|Windows Version|Notes|
+|---------------|:---------:|:---------:|-------------|----------|---------------|-----|
+|1.0.0.24       |⚫|⚫|[MS OneDrive v1.0.0.24](https://1drv.ms/u/s!Aj9wscZtY65oojd7FryJKDbpuWz6?e=1TcE7z)|[1.0.0.24](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10024)|For 64-bit Windows only| |
+|1.0.0.29       |⚫|⚫|[MS OneDrive v1.0.0.29](https://1drv.ms/u/s!Aj9wscZtY65ookE5Z7Oj608J1MCT?e=dYIwMu)|[1.0.0.29](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10029)|For both 32 and 64-bit Windows|See note about VS Redistributables|
+|1.0.0.30       |⚫|⚫|[MS OneDrive v1.0.0.30](https://1drv.ms/u/s!Aj9wscZtY65oow1UoBABMYYl36lI?e=u2zO9T)|[1.0.0.30](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10030)|For both 32 and 64-bit Windows|Limited Testing|
 
 ⚪ Not Supported ⚫ Supported
 

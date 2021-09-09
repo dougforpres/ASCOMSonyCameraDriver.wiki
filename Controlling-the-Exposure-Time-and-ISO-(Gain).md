@@ -2,7 +2,7 @@ This feature was introduced in version 1.0.0.26 - as of writing, Exposure and IS
 
 |App      |Exposure Time Adjust|ISO (Gain) Adjust|
 |---------|:----:|:----:|
-|APT      | ⚫                | ⚪              |
+|APT      | ⚫                | ⚪ (Update in the works to get this functioning) |
 |NINA     | ⚫                | ⚫              |
 |SharpCap | ⚫                | ⚫              |
 |?        | ?                  | ?               |

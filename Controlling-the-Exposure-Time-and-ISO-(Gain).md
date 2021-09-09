@@ -45,32 +45,10 @@ First, we're going to get to the directory that contains the file we need
 5. Find the folder "Common Files" and double-click to open it
 6. Find the folder "ASCOM" and double-click to open it
 7. Find the folder "Camera" and double-click to open it
-
-Now, we're going to open up a Windows shell/command-window
-
-8. Press "Windows+R"
-9. In the box, type `cmd` and press the ENTER key
-
-Now, we're going to use a cunning windows feature to avoid a lot of typing and typing errors
-You're going to be dragging a file from the Explorer window to the "cmd" window, so arrange the windows such that you can see both
-
-10. Returning to the Explorer window, find the file called `SonyCameraInfo.exe`, and using the mouse, _drag_ the file on-top of the "cmd" window, then _drop_ it there.
-
-The "cmd" window should update to show something like the following (it is important that the full "C:\Program Files\Common Files\ASCOM\Camera\SonyCameraInfo.exe" is shown):
-
-    Microsoft Windows [Version 10.0.19041.985]
-    (c) Microsoft Corporation. All rights reserved.
-    
-    C:\Users\yournamehere>"C:\Program Files\Common Files\ASCOM\Camera\SonyCameraInfo.exe"
-
-11. Press the ENTER key to run the program
+8. Double-click on "SonyCameraInfo" to run the utility
 
 If all goes well, you should eventually see something like (this is what _my_ camera prints):
 
-    Microsoft Windows [Version 10.0.19041.985]
-    (c) Microsoft Corporation. All rights reserved.
-    
-    C:\Users\yournamehere>"C:\Program Files\Common Files\ASCOM\Camera\SonyCameraInfo.exe"
     Sony Camera Info
     ~~~~~~~~~~~~~~~~
     
@@ -112,6 +90,5 @@ If all goes well, you should eventually see something like (this is what _my_ ca
          8000, 10000, 12800, 16000, 20000, 25600, 32000, 40000, 51200, 64000,
          80000, 102400,
     
-    C:\Users\yournamehere>
 
-If it takes more than a couple of seconds to appear, or your hear your camera taking a photo, please use your mouse to select all of the text in the window and then COPY, and PASTE into an email to <retrodotkiwi@gmail.com>.  Please don't take a photo or a screenshot - I have to type all of that info into the code, and having it as text will improve the odds that I'll get it right.
+If it takes more than 1-2 seconds to appear, or your hear your camera taking a photo, please use your mouse to select all of the text in the window and then COPY, and PASTE into an email to <retrodotkiwi@gmail.com>.  Please don't take a photo or a screenshot - I have to type all of that info into the code, and having it as text will improve the odds that I'll get it right.

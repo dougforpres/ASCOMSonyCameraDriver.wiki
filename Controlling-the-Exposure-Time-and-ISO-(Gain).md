@@ -1,11 +1,11 @@
 This feature was introduced in version 1.0.0.26 - as of writing, Exposure and ISO information for most models is unknown.  As people contribute the info they gather (see below) others will get the benefit without having to go through the discovery process.
 
-|App      |Exposure Time Adjust|ISO (Gain) Adjust|
-|---------|:----:|:----:|
-|APT      | ⚫                | ⚪ (Update in the works to get this functioning) |
-|NINA     | ⚫                | ⚫              |
-|SharpCap | ⚫                | ⚫              |
-|?        | ?                  | ?               |
+|App      |Exposure Time Adjust|ISO (Gain) Adjust| Notes |
+|---------|:----:|:----:|------------|
+|APT      | ⚫                | ⚪              | Update in the works to get this functioning |
+|NINA     | ⚫                | ⚫              | |
+|SharpCap | ⚫                | ⚫              | |
+|?        | ?                  | ?               | |
 
 ⚪ Not Supported ⚫ Supported (limited testing)
 

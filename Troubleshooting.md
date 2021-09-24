@@ -103,3 +103,6 @@ Note: It is suggested that you delete the prior log file before starting your ap
 3. Move to the right-hand pane
 4. Double-click "Logfile Name" and delete the text in the box (alternatively, right-click "Logfile Name" and select "Delete"
 5. Close registry editor
+
+
+Once you feel you have a log that captures the problem happening, please email it to me (or a link to it) at `retrodotkiwi AT gmail DOT com`.

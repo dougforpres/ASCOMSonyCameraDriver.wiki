@@ -36,6 +36,11 @@ Unless you really need them, set your camera to only download RAW files to your 
 ## LiveView
 The ability to support Sony LiveView was added in APT 3.82.  You need to enable "LiveView Automation" checkbox in APT for it to work properly.  From 3.84, the "LiveView Automation" checkbox is optional.
 
+Even when Preview is enabled APT will only update when the exposure time has passed (I think this is because other ASCOM cameras work this way).  So if you have it set for 30s, you'll only get a LiveView update every 30s. I suggest that you set the exposure time to 0.000s, that way the Previews will update as fast as possible (a few images per second).
+_Remember to set it back to a bigger number when you exit Preview mode!_
+
+Note that _sometimes_ the Preview feature in APT doesn't correctly use LiveView.  As such, an option was added to the driver configuration dialog that will force LiveView to be used when you attempt to take a 0.000s long exposure.  If your camera is listed as supporting LiveView, and you are still hearing it snapping away when you engage Preview, try checking the *Use LiveView for 0.0s exposures* checkbox in the settings screen for the driver.
+
 ## RAW Previews too Green
 By default, APT debayers the RAW files using it's default Gamma of 1.000.  To have the images correctly colored you need to go to APT settings screen for CCD camera and set the Red and Blue Gamma values to 1.500.  (Thanks to Yoddha of APT for pointing this setting out!)
 

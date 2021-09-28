@@ -105,4 +105,4 @@ Note: It is suggested that you delete the prior log file before starting your ap
 5. Close registry editor
 
 
-Once you feel you have a log that captures the problem happening, please email it to me (or a link to it) at `retrodotkiwi AT gmail DOT com`.
+Once you feel you have a log that captures the problem happening, please email it to me (or a link to it) at `retrodotkiwi@gmail.com`.

@@ -1,6 +1,7 @@
 | Model     | Name                | Supported | Supports LiveView | Driver | Notes |
 |-----------|---------------------|:---------:|:-----------------:|--------|-------|
 |DSC-RX10M4 | Sony DSC RX10 Mk IV | ✅ |   | MTP | |
+|ILCE-1     | Sony α1             | ✅ | ✅ | MTP | Requires tweaks in Windows Device Manager, see below |
 |ILCE-5000  | Sony α5000          | ✅ |   | MTP | |
 |ILCE-5100  | Sony α5100          | ✅ |   | MTP | |
 |ILCE-6000  | Sony α6000          | ✅ |   | MTP | |
@@ -16,6 +17,7 @@
 |ILCE-7R    | Sony α7R            | ✅ | ✅ | MTP | |
 |ILCE-7RM2  | Sony α7R Mk II      | ✅ | ✅ | MTP | |
 |ILCE-7RM3  | Sony α7R Mk III     | ✅ | ✅ | MTP | |
+|ILCE-7RM3A | Sony α7R Mk IIIa    | ✅ | ✅ | MTP | |
 |ILCE-7RM4  | Sony α7R Mk IV      | ✅ | ✅ | MTP | Requires tweaks in Windows Device Manager, see below |
 |ILCE-7S    | Sony α7S            | ✅ | ✅ | MTP | |
 |ILCE-7SM2  | Sony α7S Mk II      | ✅ | ✅ | MTP | |

@@ -14,8 +14,7 @@ The installer is currently stored in my Google Drive or Microsoft OneDrive:
 |1.0.0.24       |⚫|⚫|[MS OneDrive v1.0.0.24](https://1drv.ms/u/s!Aj9wscZtY65oojd7FryJKDbpuWz6?e=1TcE7z)|[1.0.0.24](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10024)|For 64-bit Windows only| |
 |1.0.0.29       |⚫|⚫|[MS OneDrive v1.0.0.29](https://1drv.ms/u/s!Aj9wscZtY65ookE5Z7Oj608J1MCT?e=dYIwMu)|[1.0.0.29](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10029)|For both 32 and 64-bit Windows|See note about VS Redistributables|
 |1.0.0.30       |⚫|⚫|[MS OneDrive v1.0.0.30](https://1drv.ms/u/s!Aj9wscZtY65oow1UoBABMYYl36lI?e=u2zO9T)|[1.0.0.30](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10030)|For both 32 and 64-bit Windows| |
-|1.0.0.31       |⚫|⚫|[MS OneDrive v1.0.0.31](https://1drv.ms/u/s!Aj9wscZtY65ooxRwweDkGbbc-N7Q?e=hvLHoO)|[1.0.0.31](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10031)|For both 32 and 64-bit Windows|Limited Testing|
-|1.0.0.32       |⚫|⚫|[MS OneDrive v1.0.0.32](https://1drv.ms/u/s!Aj9wscZtY65oox1i-QkphhVccuMA?e=GaJknj)|[1.0.0.32](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10032)|For both 32 and 64-bit Windows|Limited Testing|
+|1.0.0.33       |⚫|⚫|[MS OneDrive v1.0.0.33](https://1drv.ms/u/s!Aj9wscZtY65ooyGFfYJ4rj1DF4Zt?e=tdgadE)|[1.0.0.33](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10033)|For Both 32 and 64-bit Windows|Released: April 2, 2022|
 
 ⚪ Not Supported ⚫ Supported
 

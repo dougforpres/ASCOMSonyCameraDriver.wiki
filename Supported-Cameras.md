@@ -13,6 +13,7 @@
 |ILCE-7     | Sony α7             | ✅ |   | MTP | |
 |ILCE-7M2   | Sony α7 Mk II       | ✅ | ✅ | MTP | |
 |ILCE-7M3   | Sony α7 Mk III      | ✅ | ✅ | MTP | |
+|ILCE-7M4   | Sony α7 Mk IV       | ✅ | ✅ | MTP | Added in v1.0.0.36 - Requires tweaks in Windows Device Manager, see below |
 |ILCE-7C    | Sony α7C            | ✅ | ✅ | MTP | Requires tweaks in Windows Device Manager, see below |
 |ILCE-7R    | Sony α7R            | ✅ | ✅ | MTP | |
 |ILCE-7RM2  | Sony α7R Mk II      | ✅ | ✅ | MTP | |

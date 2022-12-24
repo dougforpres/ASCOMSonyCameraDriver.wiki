@@ -10,6 +10,7 @@
 |ILCE-6400  | Sony α6400          | ✅ | ✅ | MTP | |
 |ILCE-6500  | Sony α6500          | ✅ | ✅ | MTP | |
 |ILCE-6600  | Sony α6600          | ✅ | ✅ | MTP | |
+|ILCE-68    | Sony α68            | ✅ | ✅ | MTP | |
 |ILCE-7     | Sony α7             | ✅ |   | MTP | |
 |ILCE-7M2   | Sony α7 Mk II       | ✅ | ✅ | MTP | |
 |ILCE-7M3   | Sony α7 Mk III      | ✅ | ✅ | MTP | |
@@ -20,6 +21,7 @@
 |ILCE-7RM3  | Sony α7R Mk III     | ✅ | ✅ | MTP | |
 |ILCE-7RM3A | Sony α7R Mk IIIa    | ✅ | ✅ | MTP | |
 |ILCE-7RM4  | Sony α7R Mk IV      | ✅ | ✅ | MTP | Requires tweaks in Windows Device Manager, see below |
+|ILCE-7RM4A | Sony α7R Mk IVa     | ✅ | ✅ | MTP | Requires tweaks in Windows Device Manager, see below |
 |ILCE-7S    | Sony α7S            | ✅ | ✅ | MTP | |
 |ILCE-7SM2  | Sony α7S Mk II      | ✅ | ✅ | MTP | |
 |ILCE-7SM3  | Sony α7S Mk III     | ✅ | ✅ | MTP | Requires tweaks in Windows Device Manager, see below |
@@ -27,6 +29,8 @@
 |ILCA-99M2  | Sony α99 Mk II      | ✅ | ✅ | MTP | |
 |SLT-A58    | Sony SLT-A58        | ✅ |   | MTP | |
 |SLT-A99V   | Sony SLT-A99V       | ✅ | ✅ | MTP | |
+|DSC-RX10M4 | Sony SDC RX-10 Mk IV| ✅ |   | MTP | |
+|ZV-E10     | Sony αZV-E10        | ✅ | ✅ | MTP | |
 |           | Your Camera Here    | ? | ? | |
 
 ⚪ Not Supported

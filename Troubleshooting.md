@@ -34,7 +34,7 @@ Here's what the output looks like on my computer:
     ...
 
 If it pops up a message-box telling you that a file `MSVCP120.dll` couldn't be loaded, you need to install the *VC 2013 Redistributable*.
-See [[Below (General problems with libraw)|general-problems-with-libraw]]
+See [[Below (General problems with libraw)|troubleshooting#general-problems-with-libraw]]
 
 ## The ASCOM Driver Log
 This is automatically created when you check the "Diagnostics" box in the driver setup dialog in APT/NINA/SharpCap.

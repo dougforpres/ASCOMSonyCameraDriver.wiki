@@ -34,7 +34,7 @@ Here's what the output looks like on my computer:
     ...
 
 If it pops up a message-box telling you that a file `MSVCP120.dll` couldn't be loaded, you need to install the *VC 2013 Redistributable*.
-See [[Below|General Problems with libraw]]
+See [[Below (General problems with libraw)|General-Problems-with-libraw]]
 
 ## The ASCOM Driver Log
 This is automatically created when you check the "Diagnostics" box in the driver setup dialog in APT/NINA/SharpCap.
@@ -96,7 +96,7 @@ Note: It is suggested that you delete the prior log file before starting your ap
 4. Double-click "Logfile Name" and delete the text in the box (alternatively, right-click "Logfile Name" and select "Delete"
 5. Close registry editor
 
-## General Problems with libraw
+## General problems with libraw
 The version of libraw that is distributed with this driver requires some old Microsoft runtime files.  These are not auto-included, but can be downloaded and installed from the Microsoft website.
 
 https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0

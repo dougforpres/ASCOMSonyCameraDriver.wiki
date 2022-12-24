@@ -34,15 +34,7 @@ Here's what the output looks like on my computer:
     ...
 
 If it pops up a message-box telling you that a file `MSVCP120.dll` couldn't be loaded, you need to install the *VC 2013 Redistributable*.
-This can be found on the Microsoft support website:
-
-https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0
-
-1. Look for the _Visual Studio 2013 (VC++ 12.0)_ heading and click on the _first_ link: *Microsoft Visual C++ Redistributable Packages for Visual Studio 2013*.
-2. Choose your language, and select either the 64-bit version (x64) if you have a 64-bit version of Windows, or the 32-bit version (x86) if you have an older 32-bit version of Windows.
-3. Once it has downloaded, double-click on the installer to install the code.
-
-Hopefully this will fix your problem.
+See [[Below|General Problems with libraw]]
 
 ## The ASCOM Driver Log
 This is automatically created when you check the "Diagnostics" box in the driver setup dialog in APT/NINA/SharpCap.
@@ -103,6 +95,17 @@ Note: It is suggested that you delete the prior log file before starting your ap
 3. Move to the right-hand pane
 4. Double-click "Logfile Name" and delete the text in the box (alternatively, right-click "Logfile Name" and select "Delete"
 5. Close registry editor
+
+## General Problems with libraw
+The version of libraw that is distributed with this driver requires some old Microsoft runtime files.  These are not auto-included, but can be downloaded and installed from the Microsoft website.
+
+https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0
+
+1. Look for the _Visual Studio 2013 (VC++ 12.0)_ heading and click on the _first_ link: *Microsoft Visual C++ Redistributable Packages for Visual Studio 2013*.
+2. Choose your language, and select either the 64-bit version (x64) if you have a 64-bit version of Windows, or the 32-bit version (x86) if you have an older 32-bit version of Windows.
+3. Once it has downloaded, double-click on the installer to install the code.
+
+Hopefully this will fix your problem.
 
 
 Once you feel you have a log that captures the problem happening, please email it to me (or a link to it) at `retrodotkiwi@gmail.com`.

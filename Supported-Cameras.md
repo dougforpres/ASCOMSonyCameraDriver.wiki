@@ -30,13 +30,13 @@
 |SLT-A58    | Sony SLT-A58        | ✅ |   | MTP | |
 |SLT-A99V   | Sony SLT-A99V       | ✅ | ✅ | MTP | |
 |DSC-RX10M4 | Sony SDC RX-10 Mk IV| ✅ |   | MTP | |
-|ZV-E10     | Sony αZV-E10        | ✅ | ✅ | MTP | |
+|ZV-E10     | Sony αZV-E10        | ✅ | ✅ | MTP | LiveView 1024x576 |
 |           | Your Camera Here    | ? | ? | |
 
 ⚪ Not Supported
 ⚫ Supported
 
-LiveView on all currently supported cameras returns a 1024x680 preview image that mirrors what is shown on the camera LCD/Viewfinder (without overlays), so is useful especially when using focus-assist.  The preview is small enough that applications like APT can update the image multiple times a second.
+Except where noted, LiveView on all currently supported cameras returns a 1024x680 preview image that mirrors what is shown on the camera LCD/Viewfinder (without overlays), so is useful especially when using focus-assist.  The preview is small enough that applications like APT can update the image multiple times a second.
 
 If your camera is not listed but works with the Sony Imaging Edge Remote software over a USB connection, we should be able to add it here.  See the [[Installation|Installation]] page for how to get the info needed.
 

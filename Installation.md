@@ -30,7 +30,7 @@ With v1.0.0.38 I have built new 32 and 64-bit DLL's based on the libraw 0.21.0 s
 It is also possible that it may support the newer uncompressed ARW files (if someone could let me know that would be great)
 The newer libraw has been lightly tested with my a6400 camera.
 
-### Upgrading from the older (1.0.0.16 and prior) 32-bit only driver to the new 32/64-bit version.
+## Upgrading from the older (1.0.0.16 and prior) 32-bit only driver to the new 32/64-bit version.
 If this is the first time installing the 32/64-bit version after you have previously installed the 32-bit driver, there are a couple of manual steps you need to perform in order to avoid "weirdness".
 
 

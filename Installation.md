@@ -18,6 +18,7 @@ The installer is currently stored in my Google Drive or Microsoft OneDrive:
 |1.0.0.36       |⚫|⚫|[MS OneDrive v1.0.0.36](https://1drv.ms/u/s!Aj9wscZtY65ooybhc4lR2JkKEAdh?e=ImqQNH)|[1.0.0.36](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10036)|For Both 32 and 64-bit Windows|Released: July 9, 2022|
 |1.0.0.37       |⚫|⚫|[MS OneDrive v1.0.0.37](https://1drv.ms/u/s!Aj9wscZtY65ooyda8A3NxzKrtkQE?e=FMeoyN)|[1.0.0.37](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10037)|For Both 32 and 64-bit Windows|Released: Dec 24, 2022|
 |1.0.0.38       |⚫|⚫|[MS OneDrive v1.0.0.38](https://1drv.ms/u/s!Aj9wscZtY65ooynOGvqecHKDvn3g?e=jL5Nfa)|[1.0.0.38](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10038)|For Both 32 and 64-bit Windows|Includes libraw 0.21.0, Released: Dec 26, 2022|
+|1.0.0.40       |⚫|⚫|[MS OneDrive v1.0.0.40](https://1drv.ms/u/s!Aj9wscZtY65ooyrxPORdb4rY-2Cg?e=IjKKOg)|[1.0.0.40](https://github.com/dougforpres/SonyCamera/blob/master/ChangeLog.md#10040)|For Both 32 and 64-bit Windows|Released: Dec 29, 2022|
 
 ⚪ Not Supported ⚫ Supported
 

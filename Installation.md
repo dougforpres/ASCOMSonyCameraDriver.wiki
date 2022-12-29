@@ -82,7 +82,7 @@ Download and install the driver as per above.
 
 1. Ensure your camera is "ready" to be connected to (connect USB, etc). Basically go thru the steps you normally would to have it work with Imaging Edge Remote (but don't run Remote)
 1. In the "Search" box next to the Windows "Start" button, type "cmd" and press enter.
-2. Navigate to the folder that contains this driver - for a default install this should be "c:\Program Files\Common Files\ASCOM\Camera\"
+2. Navigate to the folder that contains this driver - for a default install this should be `c:\Program Files\Common Files\ASCOM\Camera\`
 3. Run the "SonyCameraInfo" utility
 
 If the camera is found, the utility will try to take two photos:

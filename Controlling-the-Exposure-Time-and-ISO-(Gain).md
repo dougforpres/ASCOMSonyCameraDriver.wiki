@@ -3,11 +3,21 @@ This feature was introduced in version 1.0.0.26 - as of writing, Exposure and IS
 |App      |Exposure Time Adjust|ISO (Gain) Adjust| Notes |
 |---------|:----:|:----:|------------|
 |APT      | ⚫                | ⚪              | Update in the works to get this functioning |
-|NINA     | ⚫                | ⚫              | |
+|NINA     | ⚫                | ⚫              | See note re ISO weirdness |
 |SharpCap | ⚫                | ⚫              | |
 |?        | ?                  | ?               | |
 
 ⚪ Not Supported ⚫ Supported (limited testing)
+
+## Note: NINA ISO Weirdness
+Recently a change was made to NINA whereby the ISO values are no longer displayed, and instead a number from 0..n is shown.
+https://bitbucket.org/Isbeorn/nina/src/105d83c6a89099285778643a4d3710fa9668665d/NINA.Equipment/Equipment/MyCamera/AscomCamera.cs?at=master#lines-77
+
+This makes it hard to pick an ISO :)
+You can get a list of the ISO values using the "SonyCameraInfo.exe" utility by running it with the "/i" parameter.
+`c:\program files\common files\ascom\camera\sonycamerainfo.exe /i`.
+Note that the list is printed starting at `1` - NINA wants numbers starting at `0`, so subtract 1 to get the NINA value.
+Hopefully the NINA people will correct this issue soon.
 
 # Using the Camera to control the exposure time
 The "out of the box" behavior of the driver is to assume the camera is set to BULB mode, and all images are taken using a timer within the driver.

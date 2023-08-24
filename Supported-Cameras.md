@@ -10,6 +10,7 @@
 |ILCE-6400  | Sony α6400          | ✅ | ✅ | MTP | |
 |ILCE-6500  | Sony α6500          | ✅ | ✅ | MTP | |
 |ILCE-6600  | Sony α6600          | ✅ | ✅ | MTP | |
+|ILCE-6700  | Sony α6700          | ✅ | ✅ | MTP | May requires tweaks in Windows Device Manager, see below |
 |ILCE-68    | Sony α68            | ✅ | ✅ | MTP | |
 |ILCE-7     | Sony α7             | ✅ |   | MTP | |
 |ILCE-7M2   | Sony α7 Mk II       | ✅ | ✅ | MTP | |

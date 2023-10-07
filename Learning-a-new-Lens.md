@@ -62,12 +62,12 @@ Send me an email @ retrodotkiwi@gmail.com with the following info:
 
 If you put the numbers into a spreadsheet and graph them you should get something like this:
 
-![A nice curve](/images/linear-lens-steps.png)
+[[/images/linear-lens-steps.png|Curve of steps]]
 
 If you switch the scale to Log, you should get a straight line:
 
-![A nice straight line](/images/log-lens-steps.png)
+[[/images/log-lens-steps.png|Log graph of steps (straight line)]]
 
 If you add an *exponential* trend-line, it should be a straight line, passing through most of the points. It will probably miss the biggest steps by a little - I don't think the steps are necessarily ideal.
 
-![Trendline, R2 is 1.0](/images/log-lens-steps-with-trendline.png)
+[[/images/log-lens-steps-with-trendline.png|Trendline added, R2 is 1]]

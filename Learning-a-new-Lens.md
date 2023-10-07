@@ -38,9 +38,7 @@ Next, the tool will move one step to the left, using the biggest step size (7). 
 
 At this point, the tool will say something like "_I moved it X steps, how many steps would you like to set?_". This is where your estimation skills come in - did it *really* move 4 steps, or was it actually more like 3.5? Enter this number.
 
-Now, it'll move all the way back to INFINITE, and start learning the next smallest step size. It'll try to make your life a little easier at this point.
-
-To date, all lenses have had a fairly similar ratio between step sizes - this has always been between 2:1 and 2.7:1 - so the tool will *automatically* move a number of steps for you, getting the focus position close-ish to the left. Your job is to take those final steps, again, trying to estimate whether that last step is full-size, or smaller.
+Now, it'll move all the way back to INFINITE, and start learning the next smallest step size. It'll try to make your life a little easier at this point. To date, all lenses have had a fairly similar ratio between step sizes - this has always been between 2:1 and 2.7:1 - so the tool will *automatically* move a number of steps for you, getting the focus position close-ish to the left. Your job is to take those final steps, again, trying to estimate whether that last step is full-size, or smaller.
 
 This is repeated for each step size down to 1.
 

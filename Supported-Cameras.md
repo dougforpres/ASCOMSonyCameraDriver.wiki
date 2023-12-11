@@ -52,7 +52,7 @@ Depending on the firmware installed on your camera, the "USB Mode" may be repres
 |**Auto**        | No           | The camera and computer will try to use the most appropriate mode. This will generally end up being "Mass Storage" or "MTP" |
 |**Mass Storage**| No           | The camera will show up as a disk-drive, allowing you to copy images/videos off the memory card |
 |**MTP**         | No           | The camera will use the MTP protocol. It shows up in the list of cameras, but Windows won't let the driver connect to the camera. My theory is that *for Sony cameras* MTP only allows retrieval of images, but prevents actual control of the camera |
-|**PC Remote**   | YES          | The camera will use the Sony version of the PTP (Picture Transfer Protocol) which is what the driver needs. PTP is a simpler version of the (MTP)[https://en.wikipedia.org/wiki/Media_Transfer_Protocol] protocol and is handled by the Windows MTP driver |
+|**PC Remote**   | YES          | The camera will use the Sony version of the PTP (Picture Transfer Protocol) which is what the driver needs. PTP is a simpler version of the [MTP (Wikipedia)](https://en.wikipedia.org/wiki/Media_Transfer_Protocol) protocol and is handled by the Windows MTP driver |
 
 ## Tweaking the Windows Device Manager for the latest Sony cameras (A7C, A7RIV, A7SIII, and newer cameras)
 Newer Sony models seem to have switched to using libusbK as the native driver in Windows.

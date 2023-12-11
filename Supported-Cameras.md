@@ -44,7 +44,17 @@ Except where noted, LiveView on all currently supported cameras returns a 1024x6
 
 If your camera is not listed but works with the Sony Imaging Edge Remote software over a USB connection, we should be able to add it here.  See the [[Installation|Installation]] page for how to get the info needed.
 
-## Tweaking the Windows Device Manager for the latest Sony cameras (A7C, A7RIV, and A7SIII to date)
+## Connection Protocol
+Depending on the firmware installed on your camera, the "USB Mode" may be represented differently. Here are some general notes that seem to apply to many cameras.
+
+| USB Mode       | Can connect? | What it's for |
+|----------------| -------------|---------------|
+|**Auto**        | No           | The camera and computer will try to use the most appropriate mode. This will generally end up being "Mass Storage" or "MTP" |
+|**Mass Storage**| No           | The camera will show up as a disk-drive, allowing you to copy images/videos off the memory card |
+|**MTP**         | No           | The camera will use the MTP protocol. It shows up in the list of cameras, but Windows won't let the driver connect to the camera. My theory is that *for Sony cameras* MTP only allows retrieval of images, but prevents actual control of the camera |
+|**PC Remote**   | YES          | The camera will use the Sony version of the PTP (Picture Transfer Protocol) which is what the driver needs. PTP is a simpler version of the (MTP)[https://en.wikipedia.org/wiki/Media_Transfer_Protocol] protocol and is handled by the Windows MTP driver |
+
+## Tweaking the Windows Device Manager for the latest Sony cameras (A7C, A7RIV, A7SIII, and newer cameras)
 Newer Sony models seem to have switched to using libusbK as the native driver in Windows.
 - This driver cannot detect the camera when it is associated with libusbK.
 - The Sony Remote software cannot detect the camera when it is associated with this driver.
@@ -63,3 +73,5 @@ Newer Sony models seem to have switched to using libusbK as the native driver in
 9. Note the current setting - one of the entries should already be selected, most probably 'libusbK`.  You will need this info to go back to using the Sony Remote software (I personally have no experience of this part of the process, but I have been told by a number of users that they switch back and forth regularly)
 10. Select `MTP USB Device` and press `Next`, Windows will update the camera to use it's built-in MTP driver
 11. You may need to disconnect and reconnect the device to associate it with the new driver
+
+**Important**: Just because the Windows driver is "MTP" this doesn't mean you should switch the camera to MTP mode - see "Connection Protocol" above.

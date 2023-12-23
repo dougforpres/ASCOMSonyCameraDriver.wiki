@@ -125,11 +125,11 @@ Example 2 - Running the utility with a _known_ camera model connected
 
     --------------------------------------
     Device #1
-      Manufacturer: Sony Corp.
+      Manufacturer: Sony Corporation
       Model:        ILCE-6400
       Connection:   Connected
       Get Info:
-       Manufacturer:                     Sony Corp.
+       Manufacturer:                     Sony Corporation
        Model:                            ILCE-6400
        Device Path:                      Sony Corporation\ILCE-6400
        Preview image width:              1024px
@@ -138,6 +138,18 @@ Example 2 - Running the utility with a _known_ camera model connected
        Full-size image height:           4024px
        Full-size image width (Cropped):  6000px
        Full-size image height (Cropped): 4000px
+       Available Exposure Times:
+         0,19660810,16384010,13107210,9830410,8519690,6553610,5242890,3932170,3276810,
+         2621450,2097162,1638410,1310730,1048586,851978,655370,524298,393226,327690,
+         262154,65539,65540,65541,65542,65544,65546,65549,65551,65556,
+         65561,65566,65576,65586,65596,65616,65636,65661,65696,65736,
+         65786,65856,65936,66036,66176,66336,66536,66786,67136,67536,
+         68036,68736,69536,
+       Available ISO Values:
+         16777215,100,125,160,200,250,320,400,500,640,
+         800,1000,1250,1600,2000,2500,3200,4000,5000,6400,
+         8000,10000,12800,16000,20000,25600,32000,40000,51200,64000,
+         80000,102400,
 
     C:\Program Files\Common Files\ASCOM\Camera>
 

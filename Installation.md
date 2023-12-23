@@ -79,18 +79,29 @@ The "Diagnostics" checkbox enables ASCOM logging for the ASCOM part of the drive
 ## If you don't have a supported Camera Model
 Download and install the driver as per above.
 
-1. Ensure your camera is "ready" to be connected to (connect USB, etc). Basically go thru the steps you normally would to have it work with Imaging Edge Remote (but don't run Remote)
-1. In the "Search" box next to the Windows "Start" button, type "cmd" and press enter.
-2. Navigate to the folder that contains this driver - for a default install this should be `c:\Program Files\Common Files\ASCOM\Camera\`
-3. Run the "SonyCameraInfo" utility
+1. Check some settings on your camera - this will speed things along:
+  * Make sure you have a memory card in the camera (this seems a bit "duh!" but this has been added for a reason :) ).
+  * Set the camera to "M" mode.
+  * Set auto-focus to "Manual".
+  * Set the file format to be "RAW" or "RAW & JPEG" ("RAW" is needed so the "PC Remote Settings" below will let you send it to the PC).
+  * Set the Aspect ratio to "3:2", OR, whatever you plan on always shooting astro with (ASCOM needs to know the image size BEFORE the photo is taken, and some apps get _very VERY_ upset if they're expecting X x Y and they get A x B).
+  * In your "PC Remote Settings", ensure "Still Img. Save Dest" includes "PC". (it's possible that if you set it to "PC Only" then you actually don't need a memory card).
+  * In your "PC Remote Settings", ensure "RAW+J PC Save Img" is either "RAW" or "RAW & JPEG" (the driver only needs RAW).
+  * Set the exposure time to either be "BULB" or some short value (we only need _a_ photo, so a short exposure speeds things along) - to speed the process, use "BULB".
+  * Set the ISO to "AUTO" (this just speeds the learning process).
+2. Ensure your camera is "ready" to be connected to (connect USB, etc). Basically go thru the steps you normally would to have it work with Imaging Edge Remote (but don't run Remote)
+3. In the "Search" box next to the Windows "Start" button, type "cmd" and press enter.
+4. Navigate to the folder that contains this driver - for a default install this should be `c:\Program Files\Common Files\ASCOM\Camera\`
+5. Run the "SonyCameraInfo" utility
 
-If the camera is found, the utility will try to take two photos:
-* First it will try to use the "LiveView" feature to take a quick preview - depending on the camera that may or may not work
-* Second it will try to take a normal photo - it may ask you to adjust settings on the camera
+If the camera is found, the utility will try to do the following:
+* Check to see if LiveView is supported.
+* It will try to take a photo - this is used to detect the camera resolution and cropping info.
+* It will try to learn all the supported exposure times - it does this by stepping down until it gets to "BULB" and then it goes the other direction until it gets to the end (this is why setting exposure time to BULB can speed things up).
+* It will try to learn all the supported ISO values - just like exposure times, it steps down until it gets to "AUTO" and then it goes the other direction.
 
-The purpose of these tests is to determine how big your camera sensor is (this info is needed by the ASCOM driver)
-
-When I get the information I'll update the driver to add support for the camera and publish a new version.
+The utility will ask you to send the displayed info to me, please do so. If possible, use the mouse to select all the text and CTRL-C/CTRL-V to paste it into an email - screenshots may seem easier, but then I have to type all the values in versus just pasting them from your email.
+When I get your information I'll update the driver to add support for the camera and publish a new version.
 
 ### Examples:
 Example 1 - Running the utility with no camera connected (or at least detected)

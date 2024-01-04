@@ -35,6 +35,7 @@ Here's what the output looks like on my computer:
 
 If it pops up a message-box telling you that a file `MSVCP120.dll` couldn't be loaded, you need to install the *VC 2013 Redistributable*.
 See [[Below (General problems with libraw)|troubleshooting#general-problems-with-libraw]]
+Another user has complained about a similar missing DLL (MSVCP140.dll) - the solution is similar to the above (MSVCP120.dll) except you need to follow the instructions for *Visual Studio 2015, 2017, 2019, and 2022* from the same page.
 
 ## The ASCOM Driver Log
 This is automatically created when you check the "Diagnostics" box in the driver setup dialog in APT/NINA/SharpCap.
@@ -97,7 +98,8 @@ Note: It is suggested that you delete the prior log file before starting your ap
 5. Close registry editor
 
 ## General problems with libraw
-The version of libraw that is distributed with this driver requires some old Microsoft runtime files.  These are not auto-included, but can be downloaded and installed from the Microsoft website.
+Older versions of this driver used a version of libraw that required some old Microsoft runtime files.  These are not auto-included, but can be downloaded and installed from the Microsoft website.
+**Newer versions (since 1.0.0.38) have used a custom build that does not have this problem**
 
 https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0
 

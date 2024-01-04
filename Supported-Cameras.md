@@ -1,42 +1,42 @@
-| Model     | Name                | Supported | Supports LiveView | Notes |
-|-----------|---------------------|:---------:|:-----------------:|-------|
-|DSC-RX10M4 | Sony DSC RX10 Mk IV | ✅ |   | |
-|ILCE-1     | Sony α1             | ✅ | ✅ | Requires tweaks in Windows Device Manager, see below |
-|ILCE-5000  | Sony α5000          | ✅ |   | |
-|ILCE-5100  | Sony α5100          | ✅ |   | |
-|ILCE-6000  | Sony α6000          | ✅ |   | |
+| Model     | Name                | Supported| Supports LiveView | Since | Notes |
+|-----------|---------------------|:--------:|:-----------------:|-------|-------|
+|DSC-RX10M4 | Sony DSC RX10 Mk IV | ✅ |   | | |
+|ILCE-1     | Sony α1             | ✅ | ✅ | | Requires tweaks in Windows Device Manager, see below |
+|ILCE-5000  | Sony α5000          | ✅ |   | | |
+|ILCE-5100  | Sony α5100          | ✅ |   | | |
+|ILCE-6000  | Sony α6000          | ✅ |   | | |
 |ILCE-6100  | Sony α6100          | ✅ | ✅ | |
-|ILCE-6300  | Sony α6300          | ✅ | ✅ | |
-|ILCE-6400  | Sony α6400          | ✅ | ✅ | |
-|ILCE-6500  | Sony α6500          | ✅ | ✅ | |
-|ILCE-6600  | Sony α6600          | ✅ | ✅ | |
-|ILCE-6700  | Sony α6700          | ✅ | ✅ | May require tweaks in Windows Device Manager, see below |
-|ILCE-68    | Sony α68            | ✅ | ✅ | |
-|ILCE-7     | Sony α7             | ✅ |   | |
-|ILCE-7M2   | Sony α7 Mk II       | ✅ | ✅ | |
-|ILCE-7M3   | Sony α7 Mk III      | ✅ | ✅ | |
-|ILCE-7M4   | Sony α7 Mk IV       | ✅ | ✅ | Requires tweaks in Windows Device Manager, see below |
-|ILCE-7C    | Sony α7C            | ✅ | ✅ | Requires tweaks in Windows Device Manager, see below |
-|ILCE-7R    | Sony α7R            | ✅ | ✅ | |
-|ILCE-7RM2  | Sony α7R Mk II      | ✅ | ✅ | |
-|ILCE-7RM3  | Sony α7R Mk III     | ✅ | ✅ | |
-|ILCE-7RM3A | Sony α7R Mk IIIa    | ✅ | ✅ | |
-|ILCE-7RM4  | Sony α7R Mk IV      | ✅ | ✅ | Requires tweaks in Windows Device Manager, see below |
-|ILCE-7RM4A | Sony α7R Mk IVa     | ✅ | ✅ | Requires tweaks in Windows Device Manager, see below |
-|ILCE-7RM5  | Sony α7R Mk V       | ✅ | ✅ | Requires tweaks in Windows Device Manager, see below |
-|ILCE-7S    | Sony α7S            | ✅ | ✅ | |
-|ILCE-7SM2  | Sony α7S Mk II      | ✅ | ✅ | |
-|ILCE-7SM3  | Sony α7S Mk III     | ✅ | ✅ | Requires tweaks in Windows Device Manager, see below |
-|ILCE-9     | Sony α9             | ✅ | ✅ | Requires tweaks in Windows Device Manager, see below |
-|ILCA-68    | Sony α68            | ✅ | ✅ | |
-|ILCA-77M2  | Sony α77 Mk II      | ✅ | ✅ | |
-|ILCA-99M2  | Sony α99 Mk II      | ✅ | ✅ | |
-|ILX-LR1    | Sony ILX-LR1        | ✅ |   | Requires tweaks in Windows Device Manager, see below |
-|SLT-A58    | Sony SLT-A58        | ✅ |   | |
-|SLT-A99V   | Sony SLT-A99V       | ✅ | ✅ | |
-|DSC-RX10M4 | Sony SDC RX-10 Mk IV| ✅ |   | |
-|ZV-E10     | Sony αZV-E10        | ✅ | ✅ | LiveView 1024x576 |
-|           | Your Camera Here    | ? | ? | |
+|ILCE-6300  | Sony α6300          | ✅ | ✅ | 1.0.0.39 | |
+|ILCE-6400  | Sony α6400          | ✅ | ✅ | | |
+|ILCE-6500  | Sony α6500          | ✅ | ✅ | | |
+|ILCE-6600  | Sony α6600          | ✅ | ✅ | | |
+|ILCE-6700  | Sony α6700          | ✅ | ✅ | 1.0.0.43 | May require tweaks in Windows Device Manager, see below |
+|ILCE-68    | Sony α68            | ✅ | ✅ | 1.0.0.42 | |
+|ILCE-7     | Sony α7             | ✅ |   | | |
+|ILCE-7M2   | Sony α7 Mk II       | ✅ | ✅ | | |
+|ILCE-7M3   | Sony α7 Mk III      | ✅ | ✅ | | |
+|ILCE-7M4   | Sony α7 Mk IV       | ✅ | ✅ | | Requires tweaks in Windows Device Manager, see below |
+|ILCE-7C    | Sony α7C            | ✅ | ✅ | | Requires tweaks in Windows Device Manager, see below |
+|ILCE-7R    | Sony α7R            | ✅ | ✅ | | |
+|ILCE-7RM2  | Sony α7R Mk II      | ✅ | ✅ | | |
+|ILCE-7RM3  | Sony α7R Mk III     | ✅ | ✅ | | |
+|ILCE-7RM3A | Sony α7R Mk IIIa    | ✅ | ✅ | | |
+|ILCE-7RM4  | Sony α7R Mk IV      | ✅ | ✅ | | Requires tweaks in Windows Device Manager, see below |
+|ILCE-7RM4A | Sony α7R Mk IVa     | ✅ | ✅ | | Requires tweaks in Windows Device Manager, see below |
+|ILCE-7RM5  | Sony α7R Mk V       | ✅ | ✅ | 1.0.0.42 | Requires tweaks in Windows Device Manager, see below |
+|ILCE-7S    | Sony α7S            | ✅ | ✅ | | |
+|ILCE-7SM2  | Sony α7S Mk II      | ✅ | ✅ | | |
+|ILCE-7SM3  | Sony α7S Mk III     | ✅ | ✅ | | Requires tweaks in Windows Device Manager, see below |
+|ILCE-9     | Sony α9             | ✅ | ✅ | 1.0.0.42 | Requires tweaks in Windows Device Manager, see below |
+|ILCA-68    | Sony α68            | ✅ | ✅ | | |
+|ILCA-77M2  | Sony α77 Mk II      | ✅ | ✅ | | |
+|ILCA-99M2  | Sony α99 Mk II      | ✅ | ✅ | | |
+|ILX-LR1    | Sony ILX-LR1        | ✅ |   | 1.0.1.18 | Requires tweaks in Windows Device Manager, see below |
+|SLT-A58    | Sony SLT-A58        | ✅ |   | | |
+|SLT-A99V   | Sony SLT-A99V       | ✅ | ✅ | | |
+|DSC-RX10M4 | Sony SDC RX-10 Mk IV| ✅ |   | | |
+|ZV-E10     | Sony αZV-E10        | ✅ | ✅ | | LiveView 1024x576 |
+|           | Your Camera Here    | ? | ? | | |
 
 ✅ Supported
 

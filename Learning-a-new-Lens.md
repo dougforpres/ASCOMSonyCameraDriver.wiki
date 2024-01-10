@@ -1,6 +1,24 @@
+## Before you start
+Not all lenses are going to be compatible. For example, my Sigma 16mm lens didn't work initially. Luckily, Sigma had since released a software update that let me add it. So, _if at first you don't succeed... try upgrading the firmware_ :)
+
+### Checking to see if it is worth following the "Learning a new lens" instructions below
+(you can skip this if you want - users of more recent cameras that had to be switched from libusbk to MTP may not be interested in flip-flopping just to get the _Remote_ program to run)
+* First, load up the "Sony Imaging Edge - Remote" tool on your PC - I'm not sure if it supports any OS other than Windows
+* Connect your camera
+* In the panel on the right is a section that allows control of focus
+
+![](https://retro.kiwi/images/Sony-Remote-Focus.png)
+* Open it up if necessary by clicking the small ">" to the left of the word "Focus"
+* Make sure focus mode is set to MF
+* Try clicking on the various `<<<`, `<<`, `<`, `>`, `>>`, `>>>` buttons and see if the focus changes on your camera
+
+If focus moved, then you're most probably going to have success with the following instructions. If it didn't, then see if you can upgrade the firmware on the lens and try again.
+
+# Learning a new lens
+
 This is a temporary page explaining how to use the cobbled-together "lets learn your lens" tool.
 
-The tool is a text-based application that goes through the steps of learning the number of steps your lens needs to get from one end of it's focus to the other.
+The tool is a text-based application that goes through the steps of learning the number of steps your lens needs to get from one end of its focus to the other.
 
 Each lens seems to have a different number of steps, and we need to know them as accurately as possible to drive focus properly from a tool like APT or NINA.
 

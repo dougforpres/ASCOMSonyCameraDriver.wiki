@@ -37,4 +37,4 @@ If you are using a camera-lens that is on the following list, you can have your 
 |-------|------|
 | a057 | 150-500mm F/5-6.7 Di III VC VXD |
 
-Lens not on this list? Want it to be? See the directions on [this page](https://github.com/dougforpres/ASCOMSonyCameraDriver/wiki/Learning-a-new-Lens)
+Lens not on this list? Want it to be? See the directions on [this page](https://github.com/dougforpres/ASCOMSonyCameraDriver/wiki/Learning-a-new-Lens).

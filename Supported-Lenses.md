@@ -31,6 +31,7 @@ If you are using a camera-lens that is on the following list, you can have your 
 | SEL50F18 | E 50mm F1.8 OSS APS-C Standard Prime |
 | SEL55210 | E 55-210mm F/4.5-6.3 OSS |
 | SEL18135 | E 18-135mm F/3.5-5.6 OSS |
+| SEL70350G | E 70-350mm F/4.5-6.3 G OSS |
 
 ## Tamron
 | Model | Name |

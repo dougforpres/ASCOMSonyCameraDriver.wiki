@@ -1,6 +1,6 @@
 | Model     | Name                | Supported| Supports LiveView | Since | Notes |
 |-----------|---------------------|:--------:|:-----------------:|-------|-------|
-|DSC-RX10M4 | Sony DSC RX10 Mk IV | ✅ |   | | |
+|DSC-RX10M4 | Sony SDC RX-10 Mk IV| ✅ |   | | |
 |ILCE-1     | Sony α1             | ✅ | ✅ | | Requires tweaks in Windows Device Manager, see below |
 |ILCE-5000  | Sony α5000          | ✅ |   | | |
 |ILCE-5100  | Sony α5100          | ✅ |   | | |
@@ -34,7 +34,6 @@
 |ILX-LR1    | Sony ILX-LR1        | ✅ |   | 1.0.1.18 | Requires tweaks in Windows Device Manager, see below |
 |SLT-A58    | Sony SLT-A58        | ✅ |   | | |
 |SLT-A99V   | Sony SLT-A99V       | ✅ | ✅ | | |
-|DSC-RX10M4 | Sony SDC RX-10 Mk IV| ✅ |   | | |
 |ZV-E10     | Sony αZV-E10        | ✅ | ✅ | | LiveView 1024x576 |
 |           | Your Camera Here    | ? | ? | | |
 

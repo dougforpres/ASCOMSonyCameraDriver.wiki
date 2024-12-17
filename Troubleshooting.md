@@ -57,7 +57,7 @@ It is suggested to only enable the log when you need to.
 **Note:** Having logging on all the time can noticeably slow the speed of the driver - especially if you have an older or slower computer/hard drive.
 
 ### The New Way (if you have a version downloaded after the update released on 4/1/2021
-1. Start -> Run -> "cmd"
+1. Start -> Run -> `cmd`
 2. Type: `cd "\Program Files\Common Files\ASCOM\Camera"`
 3. Type: `SonyCameraInfo.exe /d1` to enable logging, or `SonyCameraInfo.exe /d0` to disable logging
 4. Restart the application that uses the driver - you should see the log file show up

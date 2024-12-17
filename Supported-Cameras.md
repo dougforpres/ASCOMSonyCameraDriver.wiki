@@ -1,10 +1,12 @@
 | Model     | Name                | Supported| Supports LiveView | Since | Notes |
 |-----------|---------------------|:--------:|:-----------------:|-------|-------|
 |DSC-RX10M4 | Sony SDC RX-10 Mk IV| ✅ |   | | |
+|DSC-RX1RM2 | Sony SDC RX-1R Mk II| ✅ | ✅ | | |
 |ILCE-1     | Sony α1             | ✅ | ✅ | | Requires tweaks in Windows Device Manager, see below |
 |ILCE-5000  | Sony α5000          | ✅ |   | | |
 |ILCE-5100  | Sony α5100          | ✅ |   | | |
 |ILCE-6000  | Sony α6000          | ✅ |   | | |
+|ILCE-6001  | Sony α6000          | ✅ |   | | Strange custom a6000 |
 |ILCE-6100  | Sony α6100          | ✅ | ✅ | |
 |ILCE-6300  | Sony α6300          | ✅ | ✅ | 1.0.0.39 | |
 |ILCE-6400  | Sony α6400          | ✅ | ✅ | | |
@@ -17,6 +19,8 @@
 |ILCE-7M3   | Sony α7 Mk III      | ✅ | ✅ | | |
 |ILCE-7M4   | Sony α7 Mk IV       | ✅ | ✅ | | Requires tweaks in Windows Device Manager, see below |
 |ILCE-7C    | Sony α7C            | ✅ | ✅ | | Requires tweaks in Windows Device Manager, see below |
+|ILCE-7CM2  | Sony α7C Mk II      | ✅ | ✅ | | Requires tweaks in Windows Device Manager, see below |
+|ILCE-7CR   | Sony α7CR           | ✅ | ✅ | | Requires tweaks in Windows Device Manager, see below |
 |ILCE-7R    | Sony α7R            | ✅ | ✅ | | |
 |ILCE-7RM2  | Sony α7R Mk II      | ✅ | ✅ | | |
 |ILCE-7RM3  | Sony α7R Mk III     | ✅ | ✅ | | |

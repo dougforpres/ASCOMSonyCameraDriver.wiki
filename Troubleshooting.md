@@ -56,7 +56,6 @@ It is suggested to only enable the log when you need to.
 
 **Note:** Having logging on all the time can noticeably slow the speed of the driver - especially if you have an older or slower computer/hard drive.
 
-### The New Way (if you have a version downloaded after the update released on 4/1/2021
 1. Start -> Run -> `cmd`
 2. Type: `cd "\Program Files\Common Files\ASCOM\Camera"`
 3. Type: `SonyCameraInfo.exe /d1` to enable logging, or `SonyCameraInfo.exe /d0` to disable logging
@@ -69,33 +68,6 @@ If you'd like the file to show up on your Desktop instead, use "The Old Way" (be
 
 Note: It is suggested that you delete the prior log file before starting your application each time... it'll keep the size down and make things less complicated if you need to upload the log for troubleshooting.
 
-### The Old Way
-#### Enabling the log
-1. Start -> Run -> "regedt32"
-2. From the navigator on the left, open "HKEY_CURRENT_USER" -> "Software" -> "retro.kiwi" -> "SonyMTPCamera.dll" (don't go any deeper)
-3. Move to the right-hand pane
-4. Right-click "New" -> "String Value".  Set name to "Logfile Name"
-5. Double-click "Logfile Name" and type the full name (from file-explorer) of a text file you'd like the dll to log debugging to
-6. Right-click "New" -> "DWORD Value".  Set name to "Log Level"
-7. Double-click "Log Level" and enter the number 1 (it doesn't matter which one of decimal or hex is selected)
-8. Close registry editor
-9. Restart the application that uses the driver - you should see the log file show up
-
-Note: It is suggested that you delete the prior log file before starting your application each time... it'll keep the size down and make things less complicated if you need to upload the log for troubleshooting.
-
-#### Disabling the log temporarily (this will still write to the log file, but much much less)
-1. Start -> Run -> "regedt32"
-2. From the navigator on the left, open "HKEY_CURRENT_USER" -> "Software" -> "retro.kiwi" -> "SonyMTPCamera.dll" (don't go any deeper)
-3. Move to the right-hand pane
-4. Double-click "Log Level" and enter the number 9 (it doesn't matter which one of decimal or hex is selected)
-5. Close registry editor
-
-#### Disabling the log permanently (this will stop writing to the log file)
-1. Start -> Run -> "regedt32"
-2. From the navigator on the left, open "HKEY_CURRENT_USER" -> "Software" -> "retro.kiwi" -> "SonyMTPCamera.dll" (don't go any deeper)
-3. Move to the right-hand pane
-4. Double-click "Logfile Name" and delete the text in the box (alternatively, right-click "Logfile Name" and select "Delete"
-5. Close registry editor
 
 ## General problems with libraw
 Older versions of this driver used a version of libraw that required some old Microsoft runtime files.  These are not auto-included, but can be downloaded and installed from the Microsoft website.
